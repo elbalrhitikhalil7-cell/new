@@ -1,0 +1,2535 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App - Frames</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="screen page1 active">
+      <div class="contain">
+        <div class="scroll-view">
+          <img
+            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/a91lbwr2_expires_30_days.png"
+            alt="Illustration onboarding"
+            class="image"
+          >
+          <p class="text">
+            Trouvez des services fiables et des commerces pres de vous
+          </p>
+          <div class="view">
+            <div class="row-view">
+              <div class="box"></div>
+              <div class="box2" aria-hidden="true"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/upu2snja_expires_30_days.png"
+                alt="Indicateur"
+                class="image2"
+              >
+              <div class="box3"></div>
+            </div>
+          </div>
+          <div class="view2">
+            <div class="row-view2">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/501pu9dn_expires_30_days.png"
+                alt="Retour"
+                class="image3"
+              >
+              <button class="button" id="to-frame-2-btn" type="button" aria-label="Aller au frame suivant">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bf96e4ec_expires_30_days.png"
+                  alt="Suivant"
+                  class="image3"
+                >
+              </button>
+              <div class="box4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page2">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="column">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/e4u42awa_expires_30_days.png"
+              alt="Illustration services"
+              class="image"
+            >
+            <p class="text">
+              Services a votre portee
+            </p>
+            <p class="text2">
+              Plombiers, electriciens... disponibles rapidement
+            </p>
+            <div class="row-view">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/cpymsab2_expires_30_days.png"
+                alt="Indicateur precedent"
+                class="image2"
+              >
+              <div class="box" aria-hidden="true"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/obzenq2q_expires_30_days.png"
+                alt="Indicateur suivant"
+                class="image2"
+              >
+            </div>
+            <button class="button" id="to-frame-3-btn" type="button" aria-label="Aller au frame suivant">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/gzf0wilg_expires_30_days.png"
+                alt="Suivant"
+                class="image3"
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page3">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="column">
+            <img
+              src="./Ellipse 235.png"
+              alt="Illustration commerces locaux"
+              class="image"
+            >
+            <p class="text">
+              Commerces locaux
+            </p>
+            <p class="text2">
+              Decouvrir les commerces locaux simplement
+            </p>
+            <div class="column2">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/vl67lfbi_expires_30_days.png"
+                alt="Indicateur"
+                class="image2"
+              >
+              <div class="box" aria-hidden="true"></div>
+            </div>
+            <button class="button" id="to-frame-4-btn" type="button" aria-label="Aller au frame suivant">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/jqvgiobq_expires_30_days.png"
+                alt="Suivant"
+                class="image3"
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page4 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="column">
+            <p class="text">
+              Se connecter
+            </p>
+            <div class="column2">
+              <p class="text2">
+                Bienvenue
+              </p>
+              <p class="text3">
+                Email ou numero de telephone
+              </p>
+              <div class="view">
+                <input
+                  id="login-email"
+                  class="input input-email"
+                  type="email"
+                  placeholder="example@example.com"
+                  autocomplete="email"
+                >
+              </div>
+              <p class="text5">
+                Mot de passe
+              </p>
+              <div class="row-view">
+                <input
+                  id="login-password"
+                  class="input input-password"
+                  type="password"
+                  placeholder="*************"
+                  autocomplete="current-password"
+                >
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/2c0jlp1n_expires_30_days.png"
+                  alt="Afficher le mot de passe"
+                  class="image"
+                >
+              </div>
+              <div class="view2">
+                <p class="text6">
+                  mot de passe oublie
+                </p>
+              </div>
+              <p class="login-error" id="login-error-msg" hidden></p>
+              <div class="view3">
+                <div class="box"></div>
+              </div>
+              <div class="view4">
+                <button class="button" id="login-btn" type="button">
+                  <span class="text7">
+                    Se connecter
+                  </span>
+                </button>
+              </div>
+              <div class="view5">
+                <p class="text8">
+                  ou connecte-toi avec
+                </p>
+              </div>
+              <div class="view6">
+                <div class="row-view2">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/tm4acxqm_expires_30_days.png"
+                    alt="Connexion provider 1"
+                    class="image2"
+                  >
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/7mqrqt1x_expires_30_days.png"
+                    alt="Connexion provider 2"
+                    class="image3"
+                  >
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/anyub02c_expires_30_days.png"
+                    alt="Connexion provider 3"
+                    class="image4"
+                  >
+                </div>
+              </div>
+              <div class="view7">
+                <div class="row-view3">
+                  <p class="text9">
+                    Creer un compte
+                  </p>
+                  <button class="signup-link" id="to-frame-5-btn" type="button">
+                    S inscrire
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page5 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="back-image-btn" id="back-to-4-btn" type="button" aria-label="Retour">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/5xa2jv2z_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <p class="text">
+              S'inscrire
+            </p>
+            <div class="box"></div>
+          </div>
+          <div class="column">
+            <p class="text2">
+              Nom et Prenom
+            </p>
+            <div class="view">
+              <input class="input-field" type="text" placeholder="ARAB ARAB" autocomplete="name">
+            </div>
+            <p class="text4">
+              Mot de passe
+            </p>
+            <div class="row-view2">
+              <input class="input-field password-field" type="password" placeholder="*************" autocomplete="new-password">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/o720z9vb_expires_30_days.png"
+                alt="Afficher le mot de passe"
+                class="image2"
+              >
+            </div>
+            <p class="text5">
+              Email
+            </p>
+            <div class="view2">
+              <input class="input-field" type="email" placeholder="example@example.com" autocomplete="email">
+            </div>
+            <p class="text6">
+              Numero de telephone
+            </p>
+            <div class="view3">
+              <input class="input-field" type="tel" placeholder="+ 212 456 789" autocomplete="tel">
+            </div>
+            <div class="view4">
+              <div class="box2"></div>
+            </div>
+            <p class="text7">
+              Date de naissance
+            </p>
+            <div class="view5">
+              <input class="input-field" type="text" placeholder="DD / MM /YYY" autocomplete="bday">
+            </div>
+            <div class="view6">
+              <p class="text8">
+                En continuant, vous acceptez les Conditions d'utilisation et la Politique de confidentialite.
+              </p>
+            </div>
+            <div class="view7">
+              <button id="signup-submit-btn" type="button" class="input">
+                S'inscrire
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page6 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="page6-back-btn" id="back-to-5-btn" type="button" aria-label="Retour vers la page precedente">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ld5v8kss_expires_30_days.png"
+              alt="Illustration inscription"
+              class="image2"
+            >
+          </div>
+          <button class="row-view3 client-option-btn" id="to-frame-8-btn" type="button" aria-label="Choisir Client">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wp5wgisi_expires_30_days.png"
+              alt="Icone client"
+              class="image3"
+            >
+            <div class="column2">
+              <span class="text">
+                Client
+              </span>
+              <span class="text3">
+                je cherche un service ou un commerce
+              </span>
+            </div>
+          </button>
+          <div class="box"></div>
+          <div class="box2"></div>
+          <button class="row-view3 provider-option-btn" id="to-frame-7-btn" type="button" aria-label="Choisir Prestataire ou Commerce">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/06vbbmlr_expires_30_days.png"
+              alt="Icone prestataire"
+              class="image3"
+            >
+            <div class="column2">
+              <span class="text">
+                Prestataire / Commerce
+              </span>
+              <span class="text3">
+                je veux proposer mes services ou promouvoir mon commerce
+              </span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page7 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="page7-back-btn" id="back-to-6-btn" type="button" aria-label="Retour vers le choix du compte">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/80cc94ds_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <span class="text">
+              empreinte digitale
+            </span>
+            <div class="box"></div>
+          </div>
+          <div class="column">
+            <span class="text2">
+              Votre empreinte digitale sera stockee de maniere securisee sur votre appareil, chiffree et protegee contre tout acces non autorise. Cette etape est necessaire pour garantir la securite des donnees de nos clients et prevenir les fraudes.
+            </span>
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/8rmy4qaf_expires_30_days.png"
+              alt="Illustration empreinte digitale"
+              class="image2"
+            >
+            <button class="button" id="fingerprint-continue-btn" type="button">
+              <span class="text3">
+                Continue
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page8 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="view">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/os7wx0tx_expires_30_days.png"
+              alt="Profil"
+              class="image"
+            >
+          </div>
+          <div class="row-view">
+            <div class="row-view2">
+              <span class="text">
+                Search
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/sf3lkvou_expires_30_days.png"
+                alt="Rechercher"
+                class="image2"
+              >
+            </div>
+            <button class="page8-notif-btn" id="open-page8-notif-overlay-btn" type="button" aria-label="Ouvrir notifications">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/hkw5l6by_expires_30_days.png"
+                alt="Notification"
+                class="image3"
+              >
+            </button>
+            <button class="page8-profile-btn" id="open-page8-overlay-btn" type="button" aria-label="Ouvrir le menu profil">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/apcbjmnx_expires_30_days.png"
+                alt="Profil"
+                class="image4"
+              >
+            </button>
+          </div>
+          <div class="column">
+            <div class="view2">
+              <div class="row-view3">
+                <span class="text2">
+                  voir plus
+                </span>
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/7gxjyjo2_expires_30_days.png"
+                  alt="Voir plus"
+                  class="image5"
+                >
+              </div>
+            </div>
+            <div class="category-grid">
+              <div class="category-item">
+                <button class="category-icon-btn page8-electrician-btn" id="open-page14-btn" type="button" aria-label="Ouvrir electricien">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/fbh623bm_expires_30_days.png"
+                    alt="Electricien"
+                    class="category-icon"
+                  >
+                </button>
+                <button class="category-label-btn page8-electrician-label-btn" id="open-page14-label-btn" type="button">
+                  Electricien
+                </button>
+              </div>
+              <div class="category-item">
+                <button class="category-icon-btn page8-plumber-btn" id="open-page15-btn" type="button" aria-label="Ouvrir plombier">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/q64lkm15_expires_30_days.png"
+                    alt="Plombier"
+                    class="category-icon"
+                  >
+                </button>
+                <button class="category-label-btn page8-plumber-label-btn" id="open-page15-label-btn" type="button">
+                  Plombier
+                </button>
+              </div>
+              <div class="category-item">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ipo2wvkw_expires_30_days.png"
+                  alt="Mecanicien"
+                  class="category-icon"
+                >
+                <span class="category-label">
+                  Mecanicien
+                </span>
+              </div>
+              <div class="category-item">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/tw9v2f46_expires_30_days.png"
+                  alt="Serrurier"
+                  class="category-icon"
+                >
+                <span class="category-label">
+                  Serrurier
+                </span>
+              </div>
+              <div class="category-item">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/oona40yw_expires_30_days.png"
+                  alt="Menuisier"
+                  class="category-icon"
+                >
+                <span class="category-label">
+                  Menuisier
+                </span>
+              </div>
+            </div>
+            <div class="column2">
+              <div class="box"></div>
+            </div>
+            <span class="text6">
+              Prestataires verifies
+            </span>
+            <div class="row-view5">
+              <div class="column3">
+                <div class="view4">
+                  <div class="row-view6">
+                    <span class="text3">
+                      5.0
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/l8ao74x9_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                </div>
+                <div class="view5">
+                  <span class="text7">
+                    electricien
+                  </span>
+                </div>
+              </div>
+              <div class="column4">
+                <div class="view4">
+                  <div class="row-view7">
+                    <span class="text3">
+                      4.6
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/lf58qtzn_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                </div>
+                <div class="view6">
+                  <span class="text7">
+                    Plombier
+                  </span>
+                </div>
+              </div>
+              <div class="column5">
+                <div class="view4">
+                  <div class="row-view8">
+                    <span class="text3">
+                      4.1
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/zxdvo3kl_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                </div>
+                <div class="view7">
+                  <span class="text7">
+                    Tapissier
+                  </span>
+                </div>
+              </div>
+              <div class="column6">
+                <div class="view4">
+                  <div class="row-view9">
+                    <span class="text3">
+                      4.3
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/9jaaxl9a_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                </div>
+                <div class="view8">
+                  <span class="text7">
+                    couturiere
+                  </span>
+                </div>
+              </div>
+            </div>
+            <span class="text8">
+              Commerces + Bons plans
+            </span>
+            <div class="row-view10">
+              <div class="column7">
+                <span class="text9">
+                  -20%
+                </span>
+                <span class="text10">
+                  sur Hair SPA, Massages, et autres services
+                </span>
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ifolldvj_expires_30_days.png"
+                  alt="CTA"
+                  class="image12"
+                >
+              </div>
+              <div class="column8">
+                <div class="view9">
+                  <div class="view10">
+                    <span class="text7">
+                      secret spa
+                    </span>
+                  </div>
+                </div>
+                <div class="box2"></div>
+              </div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/a60mfzua_expires_30_days.png"
+                alt="Offre"
+                class="absolute-image"
+              >
+            </div>
+            <div class="view11">
+              <div class="row-view11">
+                <div class="box3"></div>
+                <div class="box3"></div>
+                <div class="box4"></div>
+                <div class="box3"></div>
+                <div class="box3"></div>
+              </div>
+            </div>
+            <span class="text11">
+              Proche de vous
+            </span>
+            <div class="row-view12">
+              <div class="column9">
+                <div class="row-view13">
+                  <div class="row-view14">
+                    <span class="text3">
+                      5.0
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/1wbz94wo_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/28vcl4af_expires_30_days.png"
+                    alt="Localisation"
+                    class="image13"
+                  >
+                </div>
+                <div class="absolute-view">
+                  <span class="text7">
+                    Aji t7asn
+                  </span>
+                </div>
+              </div>
+              <div class="column10">
+                <div class="row-view15">
+                  <div class="row-view16">
+                    <span class="text3">
+                      4.7
+                    </span>
+                    <img
+                      src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/0xij3tyu_expires_30_days.png"
+                      alt="Etoile"
+                      class="image11"
+                    >
+                  </div>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/4jogdgnz_expires_30_days.png"
+                    alt="Localisation"
+                    class="image13"
+                  >
+                </div>
+                <div class="view4">
+                  <div class="view12">
+                    <span class="text7">
+                      Rouler Laayoune
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row-view17">
+          <button class="home-nav-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+              alt="Accueil"
+              class="image14"
+            >
+          </button>
+          <button class="home-nav-btn" id="open-page10-home-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+            <img
+              src="./dmd.png"
+              alt="Mes demandes"
+              class="image17"
+            >
+          </button>
+          <button class="support-nav-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ek3hiuw7_expires_30_days.png"
+              alt="Support"
+              class="image16"
+            >
+          </button>
+        </div>
+
+        <div class="page8-overlay" id="page8-overlay" hidden>
+          <button class="page8-overlay-backdrop" id="close-page8-overlay-btn" type="button" aria-label="Fermer le menu"></button>
+          <aside class="page8-overlay-panel" aria-label="Menu profil">
+            <div class="p8o-top">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/0acvmedl_expires_30_days.png"
+                alt=""
+                class="p8o-logo"
+              >
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bgodfrbf_expires_30_days.png"
+                alt="Avatar"
+                class="p8o-avatar-small"
+              >
+            </div>
+
+            <div class="p8o-user">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/svps67bm_expires_30_days.png"
+                alt="Photo"
+                class="p8o-avatar"
+              >
+              <div>
+                <p class="p8o-name">khal khal</p>
+                <p class="p8o-mail">khal@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="p8o-item p8o-main">
+              <img src="./Component 47.png" alt="" class="p8o-main-profile-icon">
+              <button class="p8o-main-link" id="open-page9-btn" type="button" aria-label="Ouvrir mon profil">
+                Mon profil
+              </button>
+            </div>
+
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" id="open-page10-btn" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/mpgfh7o6_expires_30_days.png" alt=""><span>Mes demandes</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/at6b0qwk_expires_30_days.png" alt=""><span>Adresse de livraison</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bbfs86k3_expires_30_days.png" alt=""><span>Methodes de paiement</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/h7hdgcq9_expires_30_days.png" alt=""><span>Contactez-Nous</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/igdowfs0_expires_30_days.png" alt=""><span>Aide</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/i8dpry7e_expires_30_days.png" alt=""><span>Parametres</span></button>
+            <div class="p8o-sep"></div>
+
+            <button class="p8o-item p8o-logout" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/2zu2o8e4_expires_30_days.png" alt=""><span>Se deconnecter</span></button>
+          </aside>
+        </div>
+
+        <div class="page8-notif-overlay" id="page8-notif-overlay" hidden>
+          <button class="page8-notif-backdrop" id="close-page8-notif-overlay-btn" type="button" aria-label="Fermer les notifications"></button>
+          <aside class="page8-notif-panel" aria-label="Notifications">
+            <div class="p8n-column">
+              <div class="p8n-title-wrap">
+                <span class="p8n-title">Notifications</span>
+              </div>
+
+              <div class="p8n-item">
+                <button class="p8n-icon-btn" type="button">
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/3qx3b351_expires_30_days.png" alt="">
+                </button>
+                <span class="p8n-text">Le prestataire arrive dans 30 minutes.</span>
+              </div>
+              <div class="p8n-sep"></div>
+
+              <div class="p8n-item">
+                <button class="p8n-icon-btn" type="button">
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/rwnfeaud_expires_30_days.png" alt="">
+                </button>
+                <span class="p8n-text p8n-text-wide">Un commerce proche de chez vous a publie une nouveaute.</span>
+              </div>
+            </div>
+
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/j8y0k3hl_expires_30_days.png"
+              alt=""
+              class="p8n-bottom-image"
+            >
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page9 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="profile-back-btn" id="back-to-8-from-9-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/k5u6u4c1_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Mon profil
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="view2">
+              <div class="column">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/p0pfusfz_expires_30_days.png"
+                  alt="Photo de profil"
+                  class="image2"
+                >
+                <button class="absolute-button" type="button" aria-label="Modifier photo">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/qom09g2p_expires_30_days.png"
+                    alt=""
+                    class="image3"
+                  >
+                </button>
+              </div>
+            </div>
+
+            <label class="text2" for="profile-name-input">Nom et prenom</label>
+            <div class="view3">
+              <input id="profile-name-input" class="profile-input" type="text" value="arab arab" autocomplete="name">
+            </div>
+
+            <label class="text4" for="profile-birth-input">Date de naissance</label>
+            <div class="view4">
+              <input id="profile-birth-input" class="profile-input" type="text" value="09 / 10 /1991" autocomplete="bday">
+            </div>
+
+            <label class="text5" for="profile-email-input">Email</label>
+            <div class="view5">
+              <input id="profile-email-input" class="profile-input" type="email" value="Johnsmith@example.com" autocomplete="email">
+            </div>
+
+            <label class="text4" for="profile-phone-input">Numero de telephone</label>
+            <div class="view6">
+              <input id="profile-phone-input" class="profile-input" type="tel" value="+212 567 89000" autocomplete="tel">
+            </div>
+
+            <div class="view7">
+              <button class="button" id="profile-update-btn" type="button">
+                <span class="text6">
+                  Mettre a jour
+                </span>
+              </button>
+            </div>
+            <div class="view8">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/cg0r87bt_expires_30_days.png"
+                alt=""
+                class="image4"
+              >
+              <button
+                class="page9-support-hotspot open-page16-btn"
+                type="button"
+                aria-label="Ouvrir le chat support"
+              ></button>
+            </div>
+            <button class="support-chat-fab open-page16-btn" type="button" aria-label="Ouvrir le chat support">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/c30pwcjc_expires_30_days.png" alt="">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page10 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="requests-back-btn" id="back-to-8-from-10-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/5se8c1mp_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Mes demandes
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="row-view2">
+              <button class="button" type="button">
+                <span class="text2">
+                  En cours
+                </span>
+              </button>
+              <button class="button2" id="open-page22-btn" type="button">
+                <span class="text3">
+                  Termine
+                </span>
+              </button>
+              <button class="button3" type="button">
+                <span class="text3">
+                  Annule
+                </span>
+              </button>
+            </div>
+            <div class="box2"></div>
+            <div class="row-view3">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/a8agj1zh_expires_30_days.png"
+                alt="Service"
+                class="image2"
+              >
+              <div class="column">
+                <span class="text4">
+                  Technicien
+                </span>
+                <span class="text5">
+                  22 Janvier , 11:37
+                </span>
+                <button class="button4" id="open-page24-btn" type="button">
+                  <span class="text6">
+                    Annuler
+                  </span>
+                </button>
+              </div>
+              <div class="column2">
+                <div class="view2">
+                  <span class="text7">
+                    100DH
+                  </span>
+                </div>
+                <button class="button5" type="button">
+                  <span class="text8">
+                    Continuer
+                  </span>
+                </button>
+              </div>
+            </div>
+            <div class="box3"></div>
+          </div>
+          <div class="page10-fixed-bottom">
+            <button class="page10-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                alt="Accueil"
+                class="page10-bottom-home-icon"
+              >
+            </button>
+            <button class="page10-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+              <img
+                src="./casque.png"
+                alt="Support"
+                class="page10-bottom-support-icon"
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page22 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="page22-back-btn" id="back-to-10-from-22-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dlufpb8f_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Demandes
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="row-view2">
+              <button class="button" id="back-to-10-tab-btn" type="button">
+                <span class="text2">
+                  En cours
+                </span>
+              </button>
+              <button class="button2" type="button">
+                <span class="text3">
+                  Termine
+                </span>
+              </button>
+              <button class="button3" type="button">
+                <span class="text2">
+                  Annule
+                </span>
+              </button>
+            </div>
+            <div class="box2"></div>
+            <div class="row-view3">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/l870z65m_expires_30_days.png"
+                alt=""
+                class="image2"
+              >
+              <div class="column">
+                <span class="text4">
+                  Electricien
+                </span>
+                <span class="text5">
+                  29 juin, 13:20
+                </span>
+                <div class="row-view4">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/kx2esbf3_expires_30_days.png"
+                    alt=""
+                    class="image3"
+                  >
+                  <span class="text6">
+                    service effectue
+                  </span>
+                </div>
+                <button class="button4 open-page21-btn" type="button">
+                  <span class="text7">
+                    Laisser un avis
+                  </span>
+                </button>
+              </div>
+              <div class="box3"></div>
+              <div class="column2">
+                <span class="text8">
+                  200DH
+                </span>
+                <span class="text9">
+                  Nabil
+                </span>
+              </div>
+            </div>
+            <div class="box4"></div>
+            <div class="row-view5">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/9tv5r0jv_expires_30_days.png"
+                alt=""
+                class="image4"
+              >
+              <div class="column3">
+                <span class="text10">
+                  Plombier
+                </span>
+                <span class="text11">
+                  10 juin, 18:05
+                </span>
+                <div class="row-view6">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/uggv3hi2_expires_30_days.png"
+                    alt=""
+                    class="image3"
+                  >
+                  <span class="text6">
+                    service effectue
+                  </span>
+                </div>
+                <button class="button5 open-page21-btn" type="button">
+                  <span class="text12">
+                    Laisser un avis
+                  </span>
+                </button>
+              </div>
+              <div class="box3"></div>
+              <div class="column4">
+                <span class="text8">
+                  250DH
+                </span>
+                <span class="text13">
+                  Hassan
+                </span>
+              </div>
+            </div>
+            <div class="box5"></div>
+          </div>
+          <div class="page22-fixed-bottom">
+            <div class="view2">
+              <button class="page22-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                  alt="Accueil"
+                  class="page22-bottom-home-icon"
+                >
+              </button>
+              <button class="page22-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+                <img
+                  src="./casque.png"
+                  alt="Support"
+                  class="page22-bottom-support-icon"
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page24 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="page24-back-btn" id="back-to-10-from-24-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/i72g5s87_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Annuler
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="box2"></div>
+            <div class="row-view2">
+              <span class="text2">
+                J'ai change d'avis sur la demande
+              </span>
+              <img
+                src="./Property 1=Empty Point.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="box3"></div>
+            <div class="row-view3">
+              <span class="text2">
+                Delai d'execution trop long
+              </span>
+              <img
+                src="./Property 1=Empty Point.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="box4"></div>
+            <div class="row-view4">
+              <span class="text2">
+                Erreur dans l'adresse/service demande
+              </span>
+              <img
+                src="./Property 1=Empty Point.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="box4"></div>
+            <div class="row-view4">
+              <span class="text2">
+                Frais de service trop eleves
+              </span>
+              <img
+                src="./Property 1=Empty Point.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="box4"></div>
+            <span class="text3">
+              Autres
+            </span>
+            <div class="view2">
+              <textarea class="cancel-reason-input" placeholder="Autre raison..."></textarea>
+            </div>
+            <div class="view3">
+              <button class="button" id="submit-page24-btn" type="button">
+                <span class="text5">
+                  Submit
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="page24-fixed-bottom">
+            <div class="view4">
+              <button class="page24-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                  alt="Accueil"
+                  class="page24-bottom-home-icon"
+                >
+              </button>
+              <button class="page24-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+                <img
+                  src="./casque.png"
+                  alt="Support"
+                  class="page24-bottom-support-icon"
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page21 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="page21-back-btn" id="back-to-22-from-21-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/rbx0e2ue_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Laisser un avis
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="view2">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/p4o1njcs_expires_30_days.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="view3">
+              <span class="text2">
+                Electricien
+              </span>
+            </div>
+            <span class="text3">
+              Nous serions ravis de savoir ce que vous pensez de L'execution de ce service.
+            </span>
+            <div class="view4">
+              <div class="row-view2">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dysuj2oc_expires_30_days.png" alt="" class="image3">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/arqkk46c_expires_30_days.png" alt="" class="image3">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wjgo2q0o_expires_30_days.png" alt="" class="image3">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/79yty5y2_expires_30_days.png" alt="" class="image3">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/eyqqj3ls_expires_30_days.png" alt="" class="image3">
+              </div>
+            </div>
+            <div class="view5">
+              <span class="text4">
+                Laisser un commentaire
+              </span>
+            </div>
+            <div class="view6">
+              <textarea class="review-input" placeholder="ecrivez"></textarea>
+            </div>
+            <div class="row-view3">
+              <button class="button" id="cancel-page21-btn" type="button">
+                <span class="text6">
+                  Cancel
+                </span>
+              </button>
+              <button class="button2" id="submit-page21-btn" type="button">
+                <span class="text7">
+                  Submit
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="page21-fixed-bottom">
+            <div class="view7"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page14 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="view">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wptym1yy_expires_30_days.png"
+              alt="Profil"
+              class="image"
+            >
+          </div>
+          <div class="row-view">
+            <div class="row-view2">
+              <span class="text">
+                Search
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/xb83b96p_expires_30_days.png"
+                alt="Rechercher"
+                class="image2"
+              >
+            </div>
+            <button class="page14-notif-btn" id="open-page14-notif-overlay-btn" type="button" aria-label="Ouvrir notifications">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bd543rnb_expires_30_days.png"
+                alt="Notification"
+                class="image3"
+              >
+            </button>
+            <button class="page14-profile-btn" id="open-page14-overlay-btn" type="button" aria-label="Ouvrir profil">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/reg1880o_expires_30_days.png"
+                alt="Profil"
+                class="image4"
+              >
+            </button>
+          </div>
+          <div class="view2">
+            <div class="column">
+              <div class="row-view3">
+                <div class="column2">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/l53tqzzn_expires_30_days.png"
+                    alt="Electricien"
+                    class="image5"
+                  >
+                  <span class="text2">
+                    Electricien
+                  </span>
+                </div>
+                <button class="column3 page14-plumber-switch-btn" id="open-page15-from-14-btn" type="button" aria-label="Afficher la liste des plombiers">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/uqg01uxc_expires_30_days.png"
+                    alt="Plombier"
+                    class="image5"
+                  >
+                  <span class="text3">
+                    plombier
+                  </span>
+                </button>
+                <div class="column4">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/68yfalz0_expires_30_days.png"
+                    alt="Mecanicien"
+                    class="image5"
+                  >
+                  <span class="text2">
+                    mecanicien
+                  </span>
+                </div>
+                <div class="column5">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/xboqk30k_expires_30_days.png"
+                    alt="Serrurier"
+                    class="image5"
+                  >
+                  <span class="text4">
+                    serrurier
+                  </span>
+                </div>
+                <div class="column6">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/k4pm5j7j_expires_30_days.png"
+                    alt="Menuisier"
+                    class="image5"
+                  >
+                  <span class="text2">
+                    menuisier
+                  </span>
+                </div>
+              </div>
+              <div class="row-view4">
+                <span class="text5">
+                  Trier par
+                </span>
+                <span class="text6">
+                  Populaire
+                </span>
+              </div>
+              <button class="page14-nabil-btn" id="open-page17-btn" type="button" aria-label="Ouvrir le profil de nabil">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/nliaxoqh_expires_30_days.png"
+                  alt="Prestataire 1"
+                  class="image6"
+                >
+              </button>
+              <div class="row-view5">
+                <button class="page14-nabil-name-btn text7" id="open-page17-name-btn" type="button">
+                  nabil
+                </button>
+                <div class="row-view6">
+                  <span class="text8">
+                    4.7
+                  </span>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/crd9riw8_expires_30_days.png"
+                    alt="Etoile"
+                    class="image7"
+                  >
+                </div>
+                <div class="box"></div>
+                <span class="text9">
+                  200DH
+                </span>
+              </div>
+              <span class="text10">
+                Specialise en eclairage LED, maintenance et reparation electrique pour particuliers et professionnels. Solutions fiables, economiques et conformes aux normes.
+              </span>
+              <div class="box2"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/7mvokz5f_expires_30_days.png"
+                alt="Prestataire 2"
+                class="image8"
+              >
+              <div class="row-view7">
+                <span class="text11">
+                  Mouloud
+                </span>
+                <div class="row-view6">
+                  <span class="text8">
+                    4.5
+                  </span>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/vctk6xy5_expires_30_days.png"
+                    alt="Etoile"
+                    class="image7"
+                  >
+                </div>
+                <div class="box"></div>
+                <span class="text9">
+                  170DH
+                </span>
+              </div>
+              <span class="text12">
+                specialise dans la reparation, la modification et l'installation de cameras, de systemes electriques, de paraboles et d'internet
+              </span>
+            </div>
+          </div>
+        </div>
+          <div class="page14-bottom-nav">
+            <button class="page14-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png" alt="Accueil" class="image14">
+            </button>
+            <button class="page14-bottom-btn" id="open-page10-from-14-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+              <img src="./dmd.png" alt="Mes demandes" class="image17">
+            </button>
+            <button class="page14-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+              <img src="./casque.png" alt="Support" class="image16">
+            </button>
+          </div>
+
+          <div class="page14-overlay" id="page14-overlay" hidden>
+            <button class="page14-overlay-backdrop" id="close-page14-overlay-btn" type="button" aria-label="Fermer le menu"></button>
+            <aside class="page14-overlay-panel" aria-label="Menu profil">
+              <div class="p8o-top">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/0acvmedl_expires_30_days.png" alt="" class="p8o-logo">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bgodfrbf_expires_30_days.png" alt="Avatar" class="p8o-avatar-small">
+              </div>
+              <div class="p8o-user">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/svps67bm_expires_30_days.png" alt="Photo" class="p8o-avatar">
+                <div>
+                  <p class="p8o-name">khal khal</p>
+                  <p class="p8o-mail">khal@gmail.com</p>
+                </div>
+              </div>
+              <div class="p8o-item p8o-main">
+                <img src="./Component 47.png" alt="" class="p8o-main-profile-icon">
+                <button class="p8o-main-link" id="page14-open-page9-btn" type="button" aria-label="Ouvrir mon profil">
+                  Mon profil
+                </button>
+              </div>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" id="page14-open-page10-btn" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/mpgfh7o6_expires_30_days.png" alt=""><span>Mes demandes</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/at6b0qwk_expires_30_days.png" alt=""><span>Adresse de livraison</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bbfs86k3_expires_30_days.png" alt=""><span>Methodes de paiement</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/h7hdgcq9_expires_30_days.png" alt=""><span>Contactez-Nous</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/igdowfs0_expires_30_days.png" alt=""><span>Aide</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/i8dpry7e_expires_30_days.png" alt=""><span>Parametres</span></button>
+              <div class="p8o-sep"></div>
+              <button class="p8o-item p8o-logout" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/2zu2o8e4_expires_30_days.png" alt=""><span>Se deconnecter</span></button>
+            </aside>
+          </div>
+
+          <div class="page14-notif-overlay" id="page14-notif-overlay" hidden>
+            <button class="page14-notif-backdrop" id="close-page14-notif-overlay-btn" type="button" aria-label="Fermer les notifications"></button>
+            <aside class="page14-notif-panel" aria-label="Notifications">
+              <div class="p8n-column">
+                <div class="p8n-title-wrap">
+                  <span class="p8n-title">Notifications</span>
+                </div>
+                <div class="p8n-item">
+                  <button class="p8n-icon-btn" type="button">
+                    <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/3qx3b351_expires_30_days.png" alt="">
+                  </button>
+                  <span class="p8n-text">Le prestataire arrive dans 30 minutes.</span>
+                </div>
+                <div class="p8n-sep"></div>
+                <div class="p8n-item">
+                  <button class="p8n-icon-btn" type="button">
+                    <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/rwnfeaud_expires_30_days.png" alt="">
+                  </button>
+                  <span class="p8n-text p8n-text-wide">Un commerce proche de chez vous a publie une nouveaute.</span>
+                </div>
+              </div>
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/j8y0k3hl_expires_30_days.png" alt="" class="p8n-bottom-image">
+            </aside>
+          </div>
+      </div>
+    </section>
+
+    <section class="screen page15 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="view">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/9qe0r4va_expires_30_days.png"
+              alt="Profil"
+              class="image"
+            >
+          </div>
+          <div class="row-view">
+            <button class="page15-back-btn" id="back-to-previous-from-15-btn" type="button" aria-label="Retour">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+                alt="Retour"
+                class="page15-back-icon"
+              >
+            </button>
+            <div class="row-view2">
+              <span class="text">
+                Search
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/6lg5f9v5_expires_30_days.png"
+                alt="Rechercher"
+                class="image2"
+              >
+            </div>
+            <button class="page15-notif-btn" id="open-page15-notif-overlay-btn" type="button" aria-label="Ouvrir notifications">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/o3b43whi_expires_30_days.png"
+                alt="Notification"
+                class="image3"
+              >
+            </button>
+            <button class="page15-profile-btn" id="open-page15-overlay-btn" type="button" aria-label="Ouvrir profil">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/0bx0vjj8_expires_30_days.png"
+                alt="Profil"
+                class="image3"
+              >
+            </button>
+          </div>
+          <div class="view2">
+            <div class="column">
+              <div class="row-view3">
+                <button class="column2 page15-electrician-switch-btn" id="open-page14-from-15-btn" type="button" aria-label="Afficher la liste des electriciens">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/9m1u8204_expires_30_days.png"
+                    alt="Electricien"
+                    class="image4"
+                  >
+                  <span class="text2">
+                    Electricien
+                  </span>
+                </button>
+                <div class="column3">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/b55l65wh_expires_30_days.png"
+                    alt="Plombier"
+                    class="image4"
+                  >
+                  <span class="text3">
+                    plombier
+                  </span>
+                </div>
+                <div class="column4">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/addhr0j3_expires_30_days.png"
+                    alt="Mecanicien"
+                    class="image4"
+                  >
+                  <span class="text2">
+                    mecanicien
+                  </span>
+                </div>
+                <div class="column5">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/hh0v4jyd_expires_30_days.png"
+                    alt="Serrurier"
+                    class="image4"
+                  >
+                  <span class="text4">
+                    serrurier
+                  </span>
+                </div>
+                <div class="column6">
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/4ot97n99_expires_30_days.png"
+                    alt="Menuisier"
+                    class="image4"
+                  >
+                  <span class="text5">
+                    menuisier
+                  </span>
+                </div>
+              </div>
+              <div class="row-view4">
+                <span class="text6">
+                  trier par
+                </span>
+                <span class="text7">
+                  populaire
+                </span>
+              </div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/eekbxdhd_expires_30_days.png"
+                alt="Prestataire plombier 1"
+                class="image5"
+              >
+              <div class="row-view5">
+                <span class="text8">
+                  hassan
+                </span>
+                <div class="row-view6">
+                  <span class="text9">
+                    4.8
+                  </span>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/a3onowba_expires_30_days.png"
+                    alt="Etoile"
+                    class="image6"
+                  >
+                </div>
+                <div class="box"></div>
+                <span class="text10">
+                  250DH
+                </span>
+              </div>
+              <span class="text11">
+                Specialise en plomberie residentielle et commerciale, j'interviens pour les reparations de fuites, l'installation de tuyauterie et tous types de travaux de plomberie. Je propose des solutions fiables et durables.
+              </span>
+              <div class="box2"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/3jkhawru_expires_30_days.png"
+                alt="Prestataire plombier 2"
+                class="image7"
+              >
+              <div class="row-view7">
+                <span class="text8">
+                  mohcine
+                </span>
+                <div class="row-view8">
+                  <span class="text9">
+                    4.4
+                  </span>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ucxomxp8_expires_30_days.png"
+                    alt="Etoile"
+                    class="image6"
+                  >
+                </div>
+                <span class="text10">
+                  200DH
+                </span>
+              </div>
+              <span class="text12">
+                Specialise dans l'installation de lave-vaisselle, machines a laver, chauffe-eau et robinets, je realise aussi reparations, debouchages et travaux de salle de bain a Laayoune pour particuliers et professionnels.
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="page15-bottom-nav">
+          <button class="page15-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+              alt="Accueil"
+              class="image8"
+            >
+          </button>
+          <button class="page15-bottom-btn" id="open-page10-from-15-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+            <img
+              src="./dmd.png"
+              alt="Mes demandes"
+              class="bottom-demandes-icon"
+            >
+          </button>
+          <button class="page15-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+            <img
+              src="./casque.png"
+              alt="Support"
+              class="image9"
+            >
+          </button>
+        </div>
+
+        <div class="page15-overlay" id="page15-overlay" hidden>
+          <button class="page15-overlay-backdrop" id="close-page15-overlay-btn" type="button" aria-label="Fermer le menu"></button>
+          <aside class="page15-overlay-panel" aria-label="Menu profil">
+            <div class="p8o-top">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/0acvmedl_expires_30_days.png" alt="" class="p8o-logo">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bgodfrbf_expires_30_days.png" alt="Avatar" class="p8o-avatar-small">
+            </div>
+            <div class="p8o-user">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/svps67bm_expires_30_days.png" alt="Photo" class="p8o-avatar">
+              <div>
+                <p class="p8o-name">khal khal</p>
+                <p class="p8o-mail">khal@gmail.com</p>
+              </div>
+            </div>
+            <div class="p8o-item p8o-main">
+              <img src="./Component 47.png" alt="" class="p8o-main-profile-icon">
+              <button class="p8o-main-link" id="page15-open-page9-btn" type="button" aria-label="Ouvrir mon profil">
+                Mon profil
+              </button>
+            </div>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" id="page15-open-page10-btn" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/mpgfh7o6_expires_30_days.png" alt=""><span>Mes demandes</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/at6b0qwk_expires_30_days.png" alt=""><span>Adresse de livraison</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/bbfs86k3_expires_30_days.png" alt=""><span>Methodes de paiement</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/h7hdgcq9_expires_30_days.png" alt=""><span>Contactez-Nous</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/igdowfs0_expires_30_days.png" alt=""><span>Aide</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/i8dpry7e_expires_30_days.png" alt=""><span>Parametres</span></button>
+            <div class="p8o-sep"></div>
+            <button class="p8o-item p8o-logout" type="button"><img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/2zu2o8e4_expires_30_days.png" alt=""><span>Se deconnecter</span></button>
+          </aside>
+        </div>
+
+        <div class="page15-notif-overlay" id="page15-notif-overlay" hidden>
+          <button class="page15-notif-backdrop" id="close-page15-notif-overlay-btn" type="button" aria-label="Fermer les notifications"></button>
+          <aside class="page15-notif-panel" aria-label="Notifications">
+            <div class="p8n-column">
+              <div class="p8n-title-wrap">
+                <span class="p8n-title">Notifications</span>
+              </div>
+              <div class="p8n-item">
+                <button class="p8n-icon-btn" type="button">
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/3qx3b351_expires_30_days.png" alt="">
+                </button>
+                <span class="p8n-text">Le prestataire arrive dans 30 minutes.</span>
+              </div>
+              <div class="p8n-sep"></div>
+              <div class="p8n-item">
+                <button class="p8n-icon-btn" type="button">
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/rwnfeaud_expires_30_days.png" alt="">
+                </button>
+                <span class="p8n-text p8n-text-wide">Un commerce proche de chez vous a publie une nouveaute.</span>
+              </div>
+            </div>
+            <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/j8y0k3hl_expires_30_days.png" alt="" class="p8n-bottom-image">
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page16 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="support-back-btn" id="back-from-16-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/m7hbywhv_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Support
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="view2">
+              <div class="view3">
+                <span class="text2">
+                  Salam
+                </span>
+              </div>
+            </div>
+            <div class="view4">
+              <span class="text3">
+                09:00
+              </span>
+            </div>
+            <div class="view5">
+              <span class="text4">
+                Bonjour ! Veuillez choisir le numero correspondant a votre besoin pour un service plus efficace.
+              </span>
+            </div>
+            <div class="view6">
+              <span class="text5">
+                1. Gestion des Interventions<br><br>2. Gestion des Paiements<br><br>3. Profil &amp; Favoris<br><br>4. Securite &amp; Garanties<br>5. Assistance
+              </span>
+            </div>
+            <span class="text6">
+              09:00
+            </span>
+            <div class="view7">
+              <div class="view8">
+                <span class="text2">
+                  1
+                </span>
+              </div>
+            </div>
+            <div class="view9">
+              <span class="text7">
+                09:03
+              </span>
+            </div>
+            <div class="column">
+              <span class="text8">
+                Ahmed arrive dans 12min<br>2.1km nahda
+              </span>
+              <div class="row-view2">
+                <button class="button" type="button">
+                  <span class="text9">
+                    Probleme technique
+                  </span>
+                </button>
+                <button class="button2" type="button">
+                  <span class="text9">
+                    Retard intervenant
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="row-view3">
+            <button class="button3" type="button">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/oedt1xb3_expires_30_days.png"
+                alt=""
+                class="image2"
+              >
+            </button>
+            <input type="text" placeholder="ecrire ..." class="input" id="support-chat-input">
+            <button class="button4" type="button">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wbts52i5_expires_30_days.png"
+                alt=""
+                class="image3"
+              >
+            </button>
+            <button class="button5" type="button">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/c30pwcjc_expires_30_days.png"
+                alt=""
+                class="image4"
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page17 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="page17-back-btn" id="back-to-14-from-17-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ld5fvo44_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <div class="column">
+                <span class="text">
+                  nabil
+                </span>
+                <div class="row-view2">
+                  <span class="text2">
+                    4.7
+                  </span>
+                  <img
+                    src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/l0ji2o8w_expires_30_days.png"
+                    alt="Etoile"
+                    class="image2"
+                  >
+                </div>
+              </div>
+              <div class="box"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ieq80orv_expires_30_days.png"
+                alt=""
+                class="image3"
+              >
+              <div class="box"></div>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/22o29d7r_expires_30_days.png"
+                alt=""
+                class="image4"
+              >
+            </div>
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/mdpghlrl_expires_30_days.png"
+              alt="Profil nabil"
+              class="image5"
+            >
+            <span class="text3">
+              200DH
+            </span>
+            <div class="box2"></div>
+            <span class="text4">
+              electricien
+            </span>
+            <span class="text5">
+              Specialise en eclairage LED, maintenance et reparation electrique pour particuliers et professionnels. Solutions fiables, economiques et conformes aux normes.
+            </span>
+            <span class="text6">
+              Methode de paiement
+            </span>
+            <div class="row-view3">
+              <span class="text7">
+                paypal
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/xnrs6mlo_expires_30_days.png"
+                alt=""
+                class="image6"
+              >
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/6ifd6gec_expires_30_days.png"
+                alt=""
+                class="image7"
+              >
+            </div>
+            <div class="view2">
+              <div class="row-view4">
+                <span class="text8">
+                  cash
+                </span>
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wqal9eks_expires_30_days.png"
+                  alt=""
+                  class="image8"
+                >
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/qshxg9im_expires_30_days.png"
+                  alt=""
+                  class="image7"
+                >
+              </div>
+            </div>
+            <div class="row-view5">
+              <span class="text9">
+                carte bancaire
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/07lrt3ru_expires_30_days.png"
+                alt=""
+                class="image9"
+              >
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/6mg331e1_expires_30_days.png"
+                alt=""
+                class="image7"
+              >
+            </div>
+            <div class="view3">
+              <button class="button" id="open-page18-btn" type="button">
+                <span class="text10">
+                  placer la demande
+                </span>
+              </button>
+            </div>
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ak4zqps0_expires_30_days.png"
+              alt=""
+              class="image10"
+            >
+            <div class="page17-bottom-actions">
+              <button class="page17-bottom-btn page17-bottom-home-hit open-home-btn" type="button" aria-label="Aller a l'accueil"></button>
+              <button class="page17-bottom-btn page17-bottom-dmd-hit" id="open-page10-from-17-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+                <img
+                  src="./dmd.png"
+                  alt="Mes demandes"
+                  class="bottom-demandes-icon"
+                >
+              </button>
+              <button class="page17-bottom-btn page17-bottom-support-hit open-page16-btn" type="button" aria-label="Ouvrir le support"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page18 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <button class="page18-back-btn" id="back-to-17-from-18-btn" type="button" aria-label="Retour">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/3vl893hz_expires_30_days.png"
+                  alt="Retour"
+                  class="image"
+                >
+              </button>
+              <span class="text">
+                Paiment
+              </span>
+              <div class="box"></div>
+            </div>
+            <div class="row-view2">
+              <span class="text2">
+                address de Prestation
+              </span>
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/oea9h3r3_expires_30_days.png"
+                alt=""
+                class="image2"
+              >
+            </div>
+            <div class="view2">
+              <span class="text3">
+                Nahda
+              </span>
+            </div>
+            <div class="row-view3">
+              <span class="text4">
+                votre demande
+              </span>
+              <div class="view3">
+                <span class="text5">
+                  Edit
+                </span>
+              </div>
+            </div>
+            <div class="row-view4">
+              <span class="text6">
+                Nabil
+              </span>
+              <span class="text7">
+                electricien
+              </span>
+              <div class="box2"></div>
+              <span class="text4">
+                200dh
+              </span>
+            </div>
+            <div class="box3"></div>
+            <div class="row-view5">
+              <span class="text4">
+                Payment Method
+              </span>
+              <div class="view3">
+                <span class="text5">
+                  Edit
+                </span>
+              </div>
+            </div>
+            <div class="row-view6">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/boohufcd_expires_30_days.png"
+                alt=""
+                class="image3"
+              >
+              <span class="text8">
+                carte bancaire
+              </span>
+              <div class="box2"></div>
+              <div class="view4">
+                <span class="text8">
+                  *** *** *** 43 /00 /000
+                </span>
+              </div>
+            </div>
+            <div class="box4"></div>
+            <span class="text9">
+              arrive du prestataire
+            </span>
+            <div class="row-view7">
+              <span class="text8">
+                temps estime
+              </span>
+              <span class="text10">
+                25 mins
+              </span>
+            </div>
+            <div class="box5"></div>
+            <div class="view5">
+              <button class="button" id="open-page19-btn" type="button">
+                <span class="text11">
+                  Payer
+                </span>
+              </button>
+            </div>
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/26unb8la_expires_30_days.png"
+              alt=""
+              class="image4"
+            >
+            <div class="page18-bottom-actions">
+              <button class="page18-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                  alt="Accueil"
+                  class="page18-bottom-home-icon"
+                >
+              </button>
+              <button class="page18-bottom-btn" id="open-page10-from-18-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+                <img
+                  src="./dmd.png"
+                  alt="Mes demandes"
+                  class="bottom-demandes-icon"
+                >
+              </button>
+              <button class="page18-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+                <img
+                  src="./casque.png"
+                  alt="Support"
+                  class="page18-bottom-support-icon"
+                >
+              </button>
+            </div>
+            <button class="support-chat-fab open-page16-btn" type="button" aria-label="Ouvrir le chat support">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/c30pwcjc_expires_30_days.png" alt="">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page19 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <button class="page19-back-btn" id="back-to-18-from-19-btn" type="button" aria-label="Retour">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+              alt="Retour"
+              class="page19-back-icon"
+            >
+          </button>
+          <div class="view">
+            <img
+              src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/m9e63olq_expires_30_days.png"
+              alt="Demande confirmee"
+              class="image"
+            >
+          </div>
+          <span class="text">
+            demande confirmee!
+          </span>
+          <div class="view2">
+            <span class="text2">
+              Votre demande a bien ete enregistree.
+            </span>
+          </div>
+          <div class="view3">
+            <span class="text3">
+              Demande le jeudi, 24, 17H00
+            </span>
+          </div>
+          <div class="view4">
+            <button class="page19-follow-btn" id="open-page20-btn" type="button">
+              <span class="text4">
+                Suivre le prestataire
+              </span>
+            </button>
+          </div>
+          <span class="text5">
+            Si vous avez des questions, veuillez contacter directement notre service client.
+          </span>
+          <img
+            src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/1qw6ma6t_expires_30_days.png"
+            alt=""
+            class="image2"
+          >
+          <div class="page19-bottom-actions">
+            <button class="page19-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                alt="Accueil"
+                class="page19-bottom-home-icon"
+              >
+            </button>
+            <button class="page19-bottom-btn" id="open-page10-from-19-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+              <img
+                src="./dmd.png"
+                alt="Mes demandes"
+                class="bottom-demandes-icon"
+              >
+            </button>
+            <button class="page19-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+              <img
+                src="./casque.png"
+                alt="Support"
+                class="page19-bottom-support-icon"
+              >
+            </button>
+          </div>
+          <button class="support-chat-fab open-page16-btn" type="button" aria-label="Ouvrir le chat support">
+            <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/c30pwcjc_expires_30_days.png" alt="">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page20 no-scale">
+      <div class="contain">
+        <div class="view">
+          <div class="scroll-view">
+            <div class="row-view">
+              <span class="text">
+                16:04
+              </span>
+              <div class="box"></div>
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/6mk0z5aa_expires_30_days.png" alt="" class="image">
+              <div class="box2"></div>
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/wfnduhdm_expires_30_days.png" alt="" class="image2">
+            </div>
+            <div class="row-view2">
+              <button class="page20-back-btn" id="back-to-19-from-20-btn" type="button" aria-label="Retour">
+                <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ljwripnw_expires_30_days.png" alt="Retour" class="image3">
+              </button>
+              <span class="text2">
+                Suivre le prestataire
+              </span>
+              <div class="box3"></div>
+            </div>
+            <span class="text3">
+              address de Prestation
+            </span>
+            <div class="view2">
+              <span class="text4">
+                Nahda
+              </span>
+            </div>
+            <div class="column">
+              <div class="view3">
+                <div class="column2">
+                  <div class="view4">
+                    <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/uu5m9jtj_expires_30_days.png" alt="" class="image4">
+                  </div>
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/ylbnv2u9_expires_30_days.png" alt="" class="image5">
+                  <button class="button" type="button">
+                    <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/uyoogg13_expires_30_days.png" alt="" class="image6">
+                  </button>
+                </div>
+              </div>
+              <div class="absolute-view">
+                <div class="row-view3">
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/zi9r6lze_expires_30_days.png" alt="" class="image7">
+                  <span class="text5">
+                    2
+                  </span>
+                  <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/lhhubjfa_expires_30_days.png" alt="" class="image8">
+                </div>
+              </div>
+            </div>
+            <span class="text6">
+              Delai de livraison
+            </span>
+            <div class="row-view4">
+              <span class="text7">
+                temps estime
+              </span>
+              <span class="text8">
+                25 mins
+              </span>
+            </div>
+            <div class="box4"></div>
+            <div class="row-view5">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/62x66eil_expires_30_days.png" alt="" class="image9">
+              <div class="column3">
+                <span class="text7">
+                  votre demande a ete acceptee
+                </span>
+                <span class="text9">
+                  Le prestataire est en route
+                </span>
+                <span class="text10">
+                  Le prestataire est arrive
+                </span>
+              </div>
+              <div class="box"></div>
+              <div class="column3">
+                <span class="text7">
+                  2 min
+                </span>
+                <span class="text7">
+                  5 min
+                </span>
+                <span class="text7">
+                  15 min
+                </span>
+              </div>
+            </div>
+            <div class="view5">
+              <button class="button2 open-home-btn" type="button">
+                <span class="text11">
+                  retour a l'accueille
+                </span>
+              </button>
+            </div>
+            <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/lkgci2ld_expires_30_days.png" alt="" class="image10">
+            <div class="page20-bottom-actions">
+              <button class="page20-bottom-btn open-home-btn" type="button" aria-label="Aller a l'accueil">
+                <img
+                  src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/en5qod9e_expires_30_days.png"
+                  alt="Accueil"
+                  class="page20-bottom-home-icon"
+                >
+              </button>
+              <button class="page20-bottom-btn" id="open-page10-from-20-bottom-btn" type="button" aria-label="Ouvrir Mes demandes">
+                <img
+                  src="./dmd.png"
+                  alt="Mes demandes"
+                  class="bottom-demandes-icon"
+                >
+              </button>
+              <button class="page20-bottom-btn open-page16-btn" type="button" aria-label="Ouvrir le support">
+                <img
+                  src="./casque.png"
+                  alt="Support"
+                  class="page20-bottom-support-icon"
+                >
+              </button>
+            </div>
+            <button class="support-chat-fab open-page16-btn" type="button" aria-label="Ouvrir le chat support">
+              <img src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/c30pwcjc_expires_30_days.png" alt="">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page25 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="page25-back-btn" id="back-to-7-from-25-btn" type="button" aria-label="Retour">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <span class="text">
+              Verification du compte
+            </span>
+            <div class="box"></div>
+          </div>
+          <div class="column">
+            <span class="text2">
+              Choisissez votre profil pour continuer la verification.
+            </span>
+            <button class="option-btn" id="open-page26-btn" type="button">
+              <span class="text3">
+                Je suis prestataire
+              </span>
+              <span class="text4">
+                Documents obligatoires et domaine de specialisation.
+              </span>
+            </button>
+            <button class="option-btn" id="open-page27-btn" type="button">
+              <span class="text3">
+                Je veux promouvoir un commerce
+              </span>
+              <span class="text4">
+                Description du commerce et photos obligatoires.
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page26 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="page26-back-btn" id="back-to-25-from-26-btn" type="button" aria-label="Retour">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <span class="text">
+              Profil prestataire
+            </span>
+            <div class="box"></div>
+          </div>
+          <div class="form-card">
+            <label for="provider-record-upload" class="field-label">Casier judiciaire (obligatoire)</label>
+            <input id="provider-record-upload" class="file-input" type="file" accept=".pdf,.jpg,.jpeg,.png" required>
+
+            <label for="provider-id-upload" class="field-label">Carte d'identite (obligatoire)</label>
+            <input id="provider-id-upload" class="file-input" type="file" accept=".pdf,.jpg,.jpeg,.png" required>
+
+            <label for="provider-domain-input" class="field-label">Domaine de prestation / specialisation</label>
+            <textarea id="provider-domain-input" class="text-input" placeholder="Ex: Electricite, plomberie, climatisation..." required></textarea>
+
+            <button class="submit-btn" id="submit-provider-verification-btn" type="button">
+              Continuer
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page27 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="row-view">
+            <button class="page27-back-btn" id="back-to-25-from-27-btn" type="button" aria-label="Retour">
+              <img
+                src="https://storage.googleapis.com/tagjs-prod.appspot.com/v1/9Iw2Ao5NX1/dt7kj9dj_expires_30_days.png"
+                alt="Retour"
+                class="image"
+              >
+            </button>
+            <span class="text">
+              Profil commerce
+            </span>
+            <div class="box"></div>
+          </div>
+          <div class="form-card">
+            <label for="commerce-description-input" class="field-label">Description du commerce</label>
+            <textarea id="commerce-description-input" class="text-input" placeholder="Presentez votre commerce, vos produits et vos avantages..." required></textarea>
+
+            <label for="commerce-photos-upload" class="field-label">Photos du commerce (obligatoire)</label>
+            <input id="commerce-photos-upload" class="file-input" type="file" accept="image/*" multiple required>
+
+            <button class="submit-btn" id="submit-commerce-verification-btn" type="button">
+              Continuer
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen page28 no-scale">
+      <div class="contain">
+        <div class="scroll-view">
+          <div class="admin-header-wrap">
+            <button class="page28-back-btn" id="back-to-4-from-28-btn" type="button" aria-label="Retour vers connexion">
+              <span class="admin-back-icon" aria-hidden="true">&lsaquo;</span>
+            </button>
+            <span class="admin-title">Administration</span>
+          </div>
+
+          <div class="admin-tabs" role="tablist" aria-label="Navigation admin">
+            <button class="admin-tab active" id="admin-tab-stats" data-admin-tab="stats" type="button">Stats</button>
+            <button class="admin-tab" id="admin-tab-providers" data-admin-tab="providers" type="button">Prestataires</button>
+            <button class="admin-tab" id="admin-tab-users" data-admin-tab="users" type="button">Utilisateurs</button>
+            <button class="admin-tab" id="admin-tab-docs" data-admin-tab="docs" type="button">Documents</button>
+          </div>
+
+          <div class="admin-panel active" data-admin-panel="stats">
+            <div class="admin-cards-grid">
+              <article class="admin-card">
+                <span class="admin-card-icon users">&#128101;</span>
+                <strong class="admin-card-value" id="admin-stat-users">0</strong>
+                <span class="admin-card-label">Utilisateurs</span>
+              </article>
+
+              <article class="admin-card">
+                <span class="admin-card-icon providers">&#9874;</span>
+                <strong class="admin-card-value" id="admin-stat-providers">0</strong>
+                <span class="admin-card-label">Prestataires</span>
+              </article>
+
+              <article class="admin-card">
+                <span class="admin-card-icon pending">&#9203;</span>
+                <strong class="admin-card-value" id="admin-stat-pending">0</strong>
+                <span class="admin-card-label">En attente</span>
+              </article>
+
+              <article class="admin-card">
+                <span class="admin-card-icon active">&#9989;</span>
+                <strong class="admin-card-value" id="admin-stat-active">0</strong>
+                <span class="admin-card-label">Actifs</span>
+              </article>
+
+              <article class="admin-card">
+                <span class="admin-card-icon booking">&#128394;</span>
+                <strong class="admin-card-value" id="admin-stat-reservations">0</strong>
+                <span class="admin-card-label">Reservations</span>
+              </article>
+
+              <article class="admin-card">
+                <span class="admin-card-icon revenue">&#128176;</span>
+                <strong class="admin-card-value" id="admin-stat-revenue">0 DH</strong>
+                <span class="admin-card-label">Revenus</span>
+              </article>
+            </div>
+
+            <section class="admin-summary" aria-labelledby="admin-summary-title">
+              <h2 id="admin-summary-title">Resume</h2>
+              <ul>
+                <li><span class="dot orange"></span><span id="admin-summary-pending">0 prestataire(s) en attente de validation</span></li>
+                <li><span class="dot green"></span><span id="admin-summary-active">0 prestataire(s) actif(s) sur la plateforme</span></li>
+                <li><span class="dot blue"></span><span id="admin-summary-clients">0 client(s) inscrits</span></li>
+                <li><span class="dot purple"></span><span id="admin-summary-reservations">0 reservation(s) au total</span></li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="admin-panel" data-admin-panel="providers">
+            <h2 class="admin-section-title">Demandes en attente</h2>
+            <article class="admin-list-card">
+              <div class="admin-empty-icon success">&#9989;</div>
+              <p class="admin-empty-title" id="admin-providers-title">Aucune demande en attente.</p>
+              <p class="admin-empty-subtitle" id="admin-providers-subtitle">Tous les prestataires ont ete traites.</p>
+            </article>
+          </div>
+
+          <div class="admin-panel" data-admin-panel="users">
+            <h2 class="admin-section-title">Clients inscrits</h2>
+            <article class="admin-list-card">
+              <div class="admin-empty-icon user">&#128100;</div>
+              <p class="admin-empty-title" id="admin-users-clients">Aucun client inscrit.</p>
+            </article>
+
+            <h2 class="admin-section-title">Prestataires inscrits</h2>
+            <article class="admin-list-card">
+              <div class="admin-empty-icon tools">&#9874;</div>
+              <p class="admin-empty-title" id="admin-users-providers">Aucun prestataire inscrit.</p>
+            </article>
+          </div>
+
+          <div class="admin-panel" data-admin-panel="docs">
+            <h2 class="admin-section-title">Documents des prestataires</h2>
+            <article class="admin-list-card">
+              <div class="admin-empty-icon docs">&#128196;</div>
+              <p class="admin-empty-title" id="admin-docs-title">Aucun document uploade.</p>
+              <p class="admin-empty-subtitle" id="admin-docs-subtitle">Les prestataires n'ont pas encore soumis leurs documents.</p>
+            </article>
+
+            <label class="admin-upload-card" for="admin-doc-upload">
+              <input id="admin-doc-upload" class="admin-doc-input" type="file" accept=".pdf,.jpg,.jpeg,.png">
+              <div class="admin-upload-icon">&#128193;</div>
+              <p class="admin-upload-title">Glissez vos documents ici</p>
+              <p class="admin-upload-subtitle">PDF, JPG, PNG - Max 5MB</p>
+              <span class="admin-upload-btn">Parcourir</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
